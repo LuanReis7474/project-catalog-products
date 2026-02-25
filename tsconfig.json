@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "commonjs",       // Transpila os 'exports' para 'module.exports'
+    "esModuleInterop": true,    // Facilita a importação de bibliotecas antigas
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true
+  }
+}
